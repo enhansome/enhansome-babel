@@ -332,11 +332,11 @@
                 "id": 24560307,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T15:08:47Z",
-                "open_issues": 738,
+                "last_commit": "2026-11-28T15:46:28Z",
+                "open_issues": 740,
                 "owner": "babel",
                 "repo": "babel",
-                "stars": 44072,
+                "stars": 44070,
                 "topics": [
                   "ast",
                   "babel",
@@ -696,11 +696,11 @@
                 "id": 19117456,
                 "language": "TypeScript",
                 "license": null,
-                "last_commit": "2026-11-27T10:36:10Z",
+                "last_commit": "2026-11-28T14:31:31Z",
                 "open_issues": 8,
                 "owner": "formatjs",
                 "repo": "formatjs",
-                "stars": 14756,
+                "stars": 14757,
                 "topics": [
                   "formatjs",
                   "globalization",
@@ -762,7 +762,7 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2022-12-10T17:14:46Z",
-                "open_issues": 115,
+                "open_issues": 122,
                 "owner": "gajus",
                 "repo": "flow-runtime",
                 "stars": 795,
@@ -890,7 +890,7 @@
                 "open_issues": 70,
                 "owner": "istanbuljs",
                 "repo": "babel-plugin-istanbul",
-                "stars": 659,
+                "stars": 660,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:01:36.091Z"
@@ -1510,11 +1510,11 @@
             "id": 24560307,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T15:08:47Z",
-            "open_issues": 738,
+            "last_commit": "2026-11-28T15:46:28Z",
+            "open_issues": 740,
             "owner": "babel",
             "repo": "babel",
-            "stars": 44072,
+            "stars": 44070,
             "topics": [
               "ast",
               "babel",
@@ -1637,7 +1637,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T16:59:42.150Z",
+    "last_updated": "2026-11-28T15:50:47.466Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎A list of awesome Babel plugins, presets, etc.",
