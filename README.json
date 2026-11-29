@@ -332,11 +332,11 @@
                 "id": 24560307,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T15:46:28Z",
-                "open_issues": 740,
+                "last_commit": "2026-11-29T13:51:21Z",
+                "open_issues": 746,
                 "owner": "babel",
                 "repo": "babel",
-                "stars": 44070,
+                "stars": 44075,
                 "topics": [
                   "ast",
                   "babel",
@@ -1510,11 +1510,11 @@
             "id": 24560307,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T15:46:28Z",
-            "open_issues": 740,
+            "last_commit": "2026-11-29T13:51:21Z",
+            "open_issues": 746,
             "owner": "babel",
             "repo": "babel",
-            "stars": 44070,
+            "stars": 44075,
             "topics": [
               "ast",
               "babel",
@@ -1637,7 +1637,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:50:47.466Z",
+    "last_updated": "2026-11-29T15:52:47.597Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎A list of awesome Babel plugins, presets, etc.",
