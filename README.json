@@ -332,11 +332,11 @@
                 "id": 24560307,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-02T01:42:08Z",
-                "open_issues": 741,
+                "last_commit": "2026-12-03T03:57:18Z",
+                "open_issues": 742,
                 "owner": "babel",
                 "repo": "babel",
-                "stars": 44079,
+                "stars": 44078,
                 "topics": [
                   "ast",
                   "babel",
@@ -696,11 +696,11 @@
                 "id": 19117456,
                 "language": "TypeScript",
                 "license": null,
-                "last_commit": "2026-12-01T22:38:27Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-03T05:49:58Z",
+                "open_issues": 4,
                 "owner": "formatjs",
                 "repo": "formatjs",
-                "stars": 14757,
+                "stars": 14761,
                 "topics": [
                   "formatjs",
                   "globalization",
@@ -1510,11 +1510,11 @@
             "id": 24560307,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T01:42:08Z",
-            "open_issues": 741,
+            "last_commit": "2026-12-03T03:57:18Z",
+            "open_issues": 742,
             "owner": "babel",
             "repo": "babel",
-            "stars": 44079,
+            "stars": 44078,
             "topics": [
               "ast",
               "babel",
@@ -1637,7 +1637,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T03:38:10.431Z",
+    "last_updated": "2026-12-03T08:18:40.931Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎A list of awesome Babel plugins, presets, etc.",
